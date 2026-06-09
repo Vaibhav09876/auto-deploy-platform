@@ -1,4 +1,25 @@
+# =============================================================================
+# Terraform — SECURITY CRITICAL: never commit secrets or local state
+# =============================================================================
+# Real variable values (subscription IDs, resource names, ACR name, etc.)
+terraform/terraform.tfvars
+
+# Local Terraform state — contains Cosmos DB keys, ACR passwords in plaintext
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
+terraform/terraform.tfstate.d/
+
+# Root-level state (if terraform is ever run from project root)
+terraform.tfstate
+terraform.tfstate.backup
+
+# Terraform working directory (provider binaries, module cache)
+terraform/.terraform/
+terraform/.terraform.lock.hcl
+
+# =============================================================================
 # Logs
+# =============================================================================
 logs
 *.log
 npm-debug.log*

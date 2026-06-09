@@ -1,0 +1,12 @@
+app_name           = "my-app"
+port               = 3000
+subdomain          = "myapp.poc.xoriant.com"
+location           = "East US"
+resource_group     = "my-app-rg"
+acr_name           = "myappacr"
+
+# Image tags pushed to ACR — build with:
+#   docker build -t myappacr.azurecr.io/my-app-frontend:latest ./frontend
+#   docker build -t myappacr.azurecr.io/my-app-backend:latest  ./backend
+frontend_image_tag = "my-app-frontend:latest"
+backend_image_tag  = "my-app-backend:latest"

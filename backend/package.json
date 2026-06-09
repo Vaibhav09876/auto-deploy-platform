@@ -1,0 +1,13 @@
+{
+  "name": "deployment-platform-backend",
+  "version": "1.0.0",
+  "description": "Internal REST API for the Xoriant Deployment Platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@azure/cosmos": "^4.0.0"
+  }
+}
